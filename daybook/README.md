@@ -9,6 +9,14 @@ A phone-first journal, named after the accountant's book of original entry.
 
 Daily close (debits/credits), Residual Grace (carried until settled), Connecting dots, Learning log, Career compass, Weekly reconciliation, Body signals, Quiet questions, Reading notes, Free write.
 
+## Health
+
+A daily Health card with rings for water, steps and movement, a one-tap water counter with a pace hint, and sleep. Every entry can also be rated for mood, energy and health. Goals are set in Settings.
+
+## Appearance
+
+Frosted-glass design with System, Light and Dark appearance (Settings, or the sun/moon button).
+
 ## Patterns
 
 30-day mood and energy, template mix, minutes per learning thread and days since last session, career lean tally, Residual Grace carried/settled with median days to settle, weight and BP trend, top tags, CSV export for Excel, JSON backup and import, and an optional "Connect the dots with Claude" review.
